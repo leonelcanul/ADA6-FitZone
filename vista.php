@@ -1,0 +1,5 @@
+<?php
+function inicio($titulo) { ?>
+<!doctype html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>FitZone | <?=h($titulo)?></title><link rel="stylesheet" href="css/estilos.css"><link rel="stylesheet" href="css/admin.css"></head><body><header class="site-header"><a class="logo" href="index.html">FIT<span>ZONE</span></a><nav class="nav"><a href="index.html">Inicio</a><a href="planes.html">Planes</a><?php if (!empty($_SESSION['usuario'])): ?><a href="admin.php">Miembros</a><form method="post" action="logout.php"><?php campo_token(); ?><button class="button">Cerrar sesión</button></form><?php else: ?><a href="login.php">Iniciar sesión</a><?php endif; ?></nav></header><main class="page-main"><section class="page-heading"><p class="eyebrow">ADMINISTRACIÓN FITZONE</p><h1><?=h($titulo)?></h1></section><section class="section admin-section">
+<?php }
+function fin(){ echo '</section></main><footer><p>FitZone · Proyecto escolar ADA 6</p><a href="index.html">Volver al inicio</a></footer></body></html>'; }

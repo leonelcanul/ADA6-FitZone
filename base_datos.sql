@@ -1,0 +1,3 @@
+CREATE TABLE IF NOT EXISTS usuarios (id INT AUTO_INCREMENT PRIMARY KEY, nombre VARCHAR(100) NOT NULL, correo VARCHAR(150) NOT NULL UNIQUE, password_hash VARCHAR(255) NOT NULL) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+CREATE TABLE IF NOT EXISTS miembros (id INT AUTO_INCREMENT PRIMARY KEY, nombre VARCHAR(100) NOT NULL, correo VARCHAR(150) NOT NULL UNIQUE, telefono VARCHAR(25) NOT NULL DEFAULT '', plan ENUM('Esencial','Más completo','Flexible') NOT NULL, estado ENUM('Activo','Inactivo') NOT NULL DEFAULT 'Activo', creado TIMESTAMP DEFAULT CURRENT_TIMESTAMP) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+INSERT IGNORE INTO usuarios(nombre,correo,password_hash) VALUES ('Administrador','admin@fitzone.com','$2y$12$aR5IBirqe3fxs/h3cefSduuplZgt/I6aWFmRIx./dF5v6cNWy9R0K');

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FitZone, sitio de ejemplo para conocer un gimnasio, sus clases y planes.">
+  <title>FitZone | Inicio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/validacion.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="index.html">FIT<span>ZONE</span></a>
+  <nav class="nav" aria-label="Navegación principal">
+    <a class="active" href="index.html">Inicio</a>
+    <a href="nosotros.html">Nosotros</a>
+    <a href="clases.html">Clases</a>
+    <a href="planes.html">Planes</a>
+    <a href="contacto.html">Contacto</a>
+  <a href="login.php">Administración</a></nav>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">TU MEJOR VERSIÓN COMIENZA AQUÍ</p>
+      <h1>Entrena con propósito.<br><span>Supera tus límites.</span></h1>
+      <p>En FitZone encontrarás un espacio para moverte, aprender y construir hábitos saludables a tu ritmo.</p>
+      <a class="button" href="planes.html">Conoce los planes</a>
+    </div>
+    <div class="hero-card" aria-label="Mensaje motivacional">
+      <span class="hero-number">01</span>
+      <p>CONSTANCIA<br><strong>ANTES QUE PERFECCIÓN</strong></p>
+    </div>
+  </section>
+  <section class="section">
+    <p class="eyebrow">BIENVENIDO A FITZONE</p>
+    <h2>Un espacio para crecer</h2>
+    <div class="cards">
+      <article class="card"><div class="card-icon">↗</div><h3>Entrenamiento</h3><p>Rutinas adaptables para principiantes y personas con experiencia.</p></article>
+      <article class="card"><div class="card-icon">✦</div><h3>Comunidad</h3><p>Un ambiente positivo para mantener la motivación y celebrar avances.</p></article>
+      <article class="card"><div class="card-icon">◎</div><h3>Bienestar</h3><p>Promovemos el movimiento, el descanso y los hábitos sostenibles.</p></article>
+    </div>
+  </section>
+  <section class="section tools-section" aria-labelledby="herramientas-title">
+    <p class="eyebrow">FUNCIONES INTERACTIVAS</p>
+    <h2 id="herramientas-title">Herramientas FitZone</h2>
+    <div class="tools-grid">
+      <article class="tool-card">
+        <div class="card-icon" aria-hidden="true">▦</div>
+        <h3>Fecha actual</h3>
+        <p>Consulta la fecha actual, obtenida automáticamente desde tu dispositivo.</p>
+        <p id="fechaActual" class="date-display" aria-live="polite">Cargando fecha...</p>
+      </article>
+      <article class="tool-card calculator-card">
+        <div class="card-icon" aria-hidden="true">＋</div>
+        <h3>Calculadora básica</h3>
+        <p>Realiza operaciones matemáticas sencillas.</p>
+        <div class="calculator-fields">
+          <div class="form-row">
+            <label for="numero1">Primer número</label>
+            <input type="number" id="numero1" step="any" inputmode="decimal" placeholder="Ej. 12">
+          </div>
+          <div class="form-row">
+            <label for="numero2">Segundo número</label>
+            <input type="number" id="numero2" step="any" inputmode="decimal" placeholder="Ej. 4">
+          </div>
+          <div class="form-row">
+            <label for="operacion">Operación</label>
+            <select id="operacion">
+              <option value="sumar">Suma (+)</option>
+              <option value="restar">Resta (−)</option>
+              <option value="multiplicar">Multiplicación (×)</option>
+              <option value="dividir">División (÷)</option>
+            </select>
+          </div>
+          <div class="calculator-actions">
+            <button class="button" type="button" id="btnCalcular">Calcular</button>
+            <button class="button button-light" type="button" id="btnLimpiar">Limpiar</button>
+          </div>
+          <p id="resultadoCalculadora" class="calculator-result" role="status" aria-live="polite">El resultado aparecerá aquí.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section class="cta">
+    <div><p class="eyebrow">DA EL PRIMER PASO</p><h2>Tu siguiente logro te espera.</h2></div>
+    <a class="button button-light" href="contacto.html">Solicitar información</a>
+  </section>
+</main>
+<footer><p>© 2026 FitZone · Sitio académico de práctica</p><p><a href="linea-tiempo.html">Evolución de la Web</a> · <a href="https://validator.w3.org/" target="_blank" rel="noopener">Validador W3C</a></p></footer>
+  <script src="js/funcionalidades.js" defer></script>
+</body>
+</html>
